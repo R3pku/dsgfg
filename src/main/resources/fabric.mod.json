@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "menumod",
+  "version": "${version}",
+  "name": "Menu",
+  "description": "Własne menu główne na panoramie Minecrafta.",
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.menu.MenuMod"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
